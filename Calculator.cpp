@@ -1,42 +1,45 @@
 #include <iostream>
+#include <limits>
 using namespace std;
+
 int main()
 {
     double num1, num2;
     char operation;
-    cout << "Enter first number: ";
-    cin >> num1;
-    cout << "Enter operator (+, -, *, /): ";
-    cin >> operation;
-    cout << "Enter second number: ";
-    cin >> num2;
-    switch (operation)
-    {
-        case '+':
-            std::cout << "Result: " << num1 + num2 << std::endl;
-            break;
 
-        case '-':
-            std::cout << "Result: " << num1 - num2 << std::endl;
-            break;
-       
-        case '*':
-            std::cout << "Result: " << num1 * num2 << std::endl;
-            break;
-        // Case for division
-        case '/':
-    
-            if (num2 != 0) {
-                std::cout << "Result: " << num1 / num2 << std::endl;
-            } else {
-                std::cout << "Error: Division by zero is not allowed." << std::endl;
-            }
-            break;
-        
-        default:
-            std::cout << "Error: Invalid operator." << std::endl;
-            break;
+    cout << "Enter first number: ";
+    if (!(cin >> num1)) {
+        cerr << "Error: Please enter a valid number.\n";
+        return 1;
     }
 
-    return 0; 
+    cout << "Enter operator (+, -, *, /): ";
+    if (!(cin >> operation)) {
+        cerr << "Error: Please enter a valid operator.\n";
+        return 1;
+    }
+
+    cout << "Enter second number: ";
+    if (!(cin >> num2)) {
+        cerr << "Error: Please enter a valid number.\n";
+        return 1;
+    }
+
+    switch (operation)
+    {
+        case '+': cout << "Result: " << num1 + num2 << '\n'; break;
+        case '-': cout << "Result: " << num1 - num2 << '\n'; break;
+        case '*': cout << "Result: " << num1 * num2 << '\n'; break;
+        case '/':
+            if (num2 == 0) {
+                cerr << "Error: Division by zero is not allowed.\n";
+                return 1;
+            }
+            cout << "Result: " << num1 / num2 << '\n';
+            break;
+        default:
+            cerr << "Error: Invalid operator.\n";
+            return 1;
+    }
+    return 0;
 }
