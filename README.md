@@ -33,7 +33,7 @@ Run commands from the repository root.
 g++ -std=c++11 -Wall -Wextra -pedantic Calculator.cpp -o calculator
 ./calculator
 
-g++ -std=c++11 -Wall -Wextra -pedantic numberGussingGame.cpp -o number_guess
+g++ -std=c++11 -Wall -Wextra -pedantic numberGuessingGame.cpp -o number_guess
 ./number_guess
 
 g++ -std=c++11 -Wall -Wextra -pedantic TicTacToeGame.cpp -o tic_tac_toe
@@ -45,7 +45,7 @@ g++ -std=c++11 -Wall -Wextra -pedantic TicTacToeGame.cpp -o tic_tac_toe
 g++ -std=c++11 -Wall -Wextra -pedantic Calculator.cpp -o calculator.exe
 ./calculator.exe
 
-g++ -std=c++11 -Wall -Wextra -pedantic numberGussingGame.cpp -o number_guess.exe
+g++ -std=c++11 -Wall -Wextra -pedantic numberGuessingGame.cpp -o number_guess.exe
 ./number_guess.exe
 
 g++ -std=c++11 -Wall -Wextra -pedantic TicTacToeGame.cpp -o tic_tac_toe.exe
